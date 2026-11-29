@@ -14,4 +14,4 @@ SQL Server engineer since 2008. I make databases fast and safe to change, and I 
 - Homelab on Proxmox, defined in Terraform + Ansible, with an LLM failover proxy over local GPUs, RAG over its own docs and a kanban-to-agent dispatcher, operated through Claude Code agents. Architecture write-up coming on [dbm.lt](https://www.dbm.lt)
 - [vs-code-snippet-generator](https://github.com/dkultasev/vs-code-snippet-generator) — VS Code extension, 37k installs
 
-Elsewhere: [dbm.lt](https://www.dbm.lt) · [Stack Overflow](https://stackoverflow.com/users/3095866/dmitrij-kultasev) · [LinkedIn](https://www.linkedin.com/in/dmitrij-kultasev/)
+Elsewhere: [dbm.lt](https://www.dbm.lt) · [Stack Overflow](https://stackoverflow.com/users/3095866/dkultasev) · [LinkedIn](https://www.linkedin.com/in/dmitrij-kultasev/)
